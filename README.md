@@ -1,6 +1,6 @@
 # Wendell Dorta
 
-Estudante de **Análise e Desenvolvimento de Sistemas (PUC-RS)**, com foco em desenvolvimento back-end usando **Java**, **Spring Boot**, **C# / .NET** e **TypeScript**, construindo APIs REST, integrações com mensageria e aplicações containerizadas.
+Estudante de **Análise e Desenvolvimento de Sistemas (PUC-RS)**, com foco em desenvolvimento back-end usando **Java**, **Spring Boot**, construindo APIs REST, integrações com mensageria e aplicações containerizadas.
 
 - LinkedIn: [linkedin.com/in/wendell-dorta](https://www.linkedin.com/in/wendell-dorta/)
 - E-mail: wendelldorta.comercial@gmail.com
@@ -20,11 +20,3 @@ Estudante de **Análise e Desenvolvimento de Sistemas (PUC-RS)**, com foco em de
 
 - **Linguagens e Frameworks:** Java 21, Spring Boot, C#, .NET 8, TypeScript
 - **Bancos, Mensageria e Infra:** PostgreSQL, MySQL, RabbitMQ, Docker, Prometheus, Git
-
-## Formação e certificados
-
-- **Análise e Desenvolvimento de Sistemas** — PUC-RS (2025 – 2027)
-- **Técnico em Informática** — Senac (2023 – 2024)
-- **Microsserviços com Spring Cloud** — [Rocketseat](https://app.rocketseat.com.br/certificates/256697c0-5462-4148-baa0-dcfdca80bee1)
-- **OCI Foundations Associate** — [Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=420FB7A0E530B7E63B48031034D2FF8A9EE738CA6DA54B1F002B9F09E3A2217D)
-- **Hackathon ONE 2026** — [Oracle Next Education](https://credsverse.com/credentials/f58e443e-1378-4d5a-a93a-f146201ce98c)
