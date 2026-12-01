@@ -1,50 +1,30 @@
-# 👋 Olá, eu sou o Wendell Dorta
+# Wendell Dorta
 
-Estudante de **Análise e Desenvolvimento de Sistemas (PUC-RS)**.
+Estudante de **Análise e Desenvolvimento de Sistemas (PUC-RS)**, com foco em desenvolvimento back-end usando **Java**, **Spring Boot**, **C# / .NET** e **TypeScript**, construindo APIs REST, integrações com mensageria e aplicações containerizadas.
 
-Foco na construção de APIs REST, microsserviços, arquiteturas orientadas a eventos e automações robustas utilizando **Java / Kotlin (Spring Boot)**, **C# (.NET)**, **Python** e **TypeScript**, com atenção especial à confiabilidade (*Transactional Outbox*, idempotência, DLQ), testes automatizados, containerização e observabilidade.
+- LinkedIn: [linkedin.com/in/wendell-dorta](https://www.linkedin.com/in/wendell-dorta/)
+- E-mail: wendelldorta.comercial@gmail.com
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wendell-dorta/)
-[![Gmail](https://img.shields.io/badge/Email-wendelldorta.comercial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wendelldorta.comercial@gmail.com)
+## Principais projetos
 
----
-
-## 🚀 Projetos em Destaque
-
-| Projeto | Descrição | Stack Principal |
+| Projeto | O que faz | Tecnologias |
 | :--- | :--- | :--- |
-| [**EventBridge-Lab**](https://github.com/Wendell-Dorta/EventBridge-Lab) | Arquitetura orientada a eventos poliglota com **Transactional Outbox**, idempotência ponta a ponta, Retry/DLQ e observabilidade. | Kotlin, Java 21, Spring Boot 3, C# / .NET 8, RabbitMQ, PostgreSQL, Prometheus |
-| [**ChurnInsight**](https://github.com/Wendell-Dorta/Hackathon-ONE-G8-E14-ChurnInsight) | Plataforma preditiva de churn em streaming musical com **Clean Architecture**, processamento em batch, cache, rate limiting e inferência ML via ONNX (Hackathon ONE + NoCountry). | Java 21, Spring Boot 3, Python, ONNX Runtime, MySQL, Flyway, Docker, Prometheus |
-| [**SystemCrafter-Bot**](https://github.com/Wendell-Dorta/SystemCrafter-Bot) | Copiloto agêntico de arquitetura cloud com Function Calling, streaming SSE, análise multimodal e renderização de diagramas Mermaid. | Go, Next.js 15, TypeScript, Docker, Nginx, Gemini API |
-| [**Houseprice**](https://github.com/Wendell-Dorta/Houseprice) | API REST para predição de preços imobiliários com inferência ONNX in-memory, Bucket4j, Caffeine Cache, Argon2id, CRaC e Testcontainers. | Java 21, Spring Boot 3.5, ONNX, Prometheus, Docker, Testcontainers |
-| [**Projetos-ADS-PUC-RS**](https://github.com/Wendell-Dorta/Projetos-ADS-PUC-RS) | Monorepo acadêmico cobrindo microsserviços orientados a eventos, front-end com testes E2E/unitários, modelagem Oracle SQL (3FN) e criptografia em nuvem. | TypeScript, NestJS, RabbitMQ, Next.js, Jest, Cypress, Oracle SQL, Python |
-| [**Tudo-Acaba-em-Pizza**](https://github.com/Wendell-Dorta/Tudo-Acaba-em-Pizza) | Sistema integrado multiplataforma de gestão para pizzaria (PDV Desktop + Portal Web + banco relacional compartilhado com procedures e views). | C# (.NET Framework), PHP, MySQL |
+| [**EventBridge-Lab**](https://github.com/Wendell-Dorta/EventBridge-Lab) | Integração assíncrona entre API Kotlin/Spring Boot e worker .NET 8 com Transactional Outbox, idempotência, retry/DLQ e métricas. | Kotlin, Java 21, Spring Boot 3, C# / .NET 8, RabbitMQ, PostgreSQL, Prometheus |
+| [**ChurnInsight**](https://github.com/Wendell-Dorta/Hackathon-ONE-G8-E14-ChurnInsight) | API de predição de cancelamento (churn) desenvolvida no Hackathon ONE + NoCountry, com processamento em batch, rate limit, cache e modelo ONNX. | Java 21, Spring Boot 3, Python, ONNX Runtime, MySQL, Flyway, Docker |
+| [**SystemCrafter-Bot**](https://github.com/Wendell-Dorta/SystemCrafter-Bot) | Assistente de arquitetura de software com function calling no back-end, streaming SSE e renderização de diagramas Mermaid. | Go, Next.js 15, TypeScript, Docker, Nginx |
+| [**Houseprice**](https://github.com/Wendell-Dorta/Houseprice) | API REST para previsão de preços de imóveis com inferência ONNX em memória, Bucket4j, Caffeine, Argon2id e Testcontainers. | Java 21, Spring Boot 3.5, ONNX, Prometheus, Docker |
+| [**Projetos-ADS-PUC-RS**](https://github.com/Wendell-Dorta/Projetos-ADS-PUC-RS) | Repositório com projetos da graduação: microsserviços com RabbitMQ, front-end Next.js com Jest/Cypress, Oracle SQL e criptografia em Python. | TypeScript, NestJS, RabbitMQ, Next.js, Oracle SQL, Python |
+| [**Tudo-Acaba-em-Pizza**](https://github.com/Wendell-Dorta/Tudo-Acaba-em-Pizza) | Sistema de gestão para pizzaria feito no Senac unindo PDV desktop e portal web sobre o mesmo banco MySQL (procedures e views). | C# (.NET Framework), PHP, MySQL |
 
----
+## Tecnologias que uso
 
-## 💻 Tech Stack
+- **Linguagens e Frameworks:** Java 21, Spring Boot, C#, .NET 8, TypeScript
+- **Bancos, Mensageria e Infra:** PostgreSQL, MySQL, RabbitMQ, Docker, Prometheus, Git
 
-**Linguagens & Frameworks**  
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+## Formação e certificados
 
-**Dados, Mensageria, DevOps & Observabilidade**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📜 Certificações & Formação
-
-- **Análise e Desenvolvimento de Sistemas** — Pontifícia Universidade Católica do Rio Grande do Sul (PUC-RS) *(Jun/2025 – Jul/2027)*
-- **Técnico em Informática** — SENAC *(Concluído em Ago/2024)*
-- **Oracle Cloud Infrastructure (OCI) Foundations Associate** — [Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=420FB7A0E530B7E63B48031034D2FF8A9EE738CA6DA54B1F002B9F09E3A2217D)
+- **Análise e Desenvolvimento de Sistemas** — PUC-RS (2025 – 2027)
+- **Técnico em Informática** — Senac (2023 – 2024)
 - **Microsserviços com Spring Cloud** — [Rocketseat](https://app.rocketseat.com.br/certificates/256697c0-5462-4148-baa0-dcfdca80bee1)
+- **OCI Foundations Associate** — [Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=420FB7A0E530B7E63B48031034D2FF8A9EE738CA6DA54B1F002B9F09E3A2217D)
 - **Hackathon ONE 2026** — [Oracle Next Education](https://credsverse.com/credentials/f58e443e-1378-4d5a-a93a-f146201ce98c)
