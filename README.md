@@ -9,7 +9,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas (PUC-RS)**, com foco em de
 
 | Projeto | O que faz | Tecnologias |
 | :--- | :--- | :--- |
-| [**EventBridge-Lab**](https://github.com/Wendell-Dorta/EventBridge-Lab) | Integração assíncrona entre API Kotlin/Spring Boot e worker .NET 8 com Transactional Outbox, idempotência, retry/DLQ e métricas. | Kotlin, Java 21, Spring Boot 3, C# / .NET 8, RabbitMQ, PostgreSQL, Prometheus |
+| [**EventBridge-Lab**](https://github.com/Wendell-Dorta/EventBridge-Lab) | Integração orientada a eventos entre Angular, API Kotlin, worker .NET 8 e serviço Ruby on Rails com Transactional Outbox, RBAC/ABAC, SSRF Guard, HTTPS/WAF e CI DevSecOps. | Kotlin, Java 21, Spring Boot 3, C# / .NET 8, Ruby on Rails, Angular, RabbitMQ, PostgreSQL |
 | [**ChurnInsight**](https://github.com/Wendell-Dorta/Hackathon-ONE-G8-E14-ChurnInsight) | API de predição de cancelamento (churn) desenvolvida no Hackathon ONE + NoCountry, com processamento em batch, rate limit, cache e modelo ONNX. | Java 21, Spring Boot 3, Python, ONNX Runtime, MySQL, Flyway, Docker |
 | [**SystemCrafter-Bot**](https://github.com/Wendell-Dorta/SystemCrafter-Bot) | Assistente de arquitetura de software com function calling no back-end, streaming SSE e renderização de diagramas Mermaid. | Go, Next.js 15, TypeScript, Docker, Nginx |
 | [**Houseprice**](https://github.com/Wendell-Dorta/Houseprice) | API REST para previsão de preços de imóveis com inferência ONNX em memória, Bucket4j, Caffeine, Argon2id e Testcontainers. | Java 21, Spring Boot 3.5, ONNX, Prometheus, Docker |
